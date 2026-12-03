@@ -1,70 +1,75 @@
-# Getting Started with Create React App
+# Teleprompter
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple browser teleprompter built with React and Bootstrap. Paste your script, set the font size, line height and scroll speed, and press play. The text can be mirrored for use with teleprompter glass.
 
-## Available Scripts
+## Requirements
 
-In the project directory, you can run:
+- [Node.js](https://nodejs.org/) 18 or newer
+- [pnpm](https://pnpm.io/) — the version is pinned in `package.json` (`packageManager`), so the easiest way to get it is through Corepack:
 
-### `npm start`
+  ```sh
+  corepack enable
+  ```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+  Or install it globally with `npm install -g pnpm`.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Getting started
 
-### `npm test`
+```sh
+pnpm install
+pnpm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Then open [http://localhost:3000](http://localhost:3000).
 
-### `npm run build`
+## Using the teleprompter
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Click the pencil icon (or press **E**) to type or paste your script. It is saved in your browser's local storage.
+2. Click the check icon (or press **E** / **Esc**) to leave the editor.
+3. Press **Space** to start scrolling. While it plays, the controls fade out and the top and bottom of the screen are dimmed so the reading line stands out.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Keyboard shortcuts
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+| Key | Action |
+| --- | --- |
+| `Space` | Play / pause |
+| `,` / `.` | Slower / faster scrolling |
+| `←` / `→` | Smaller / larger font |
+| `↓` / `↑` | Smaller / larger line height |
+| `;` | Mirror horizontally (for teleprompter glass) |
+| `'` | Flip vertically |
+| `F` | Toggle fullscreen |
+| `R` | Reset: stop, clear the mirroring and scroll back to the top |
+| `E` | Edit the script |
 
-### `npm run eject`
+## Available scripts
+
+### `pnpm start`
+
+Runs the app in development mode at [http://localhost:3000](http://localhost:3000). The page reloads when you make changes.
+
+### `pnpm test`
+
+Runs the tests in interactive watch mode. See [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+
+### `pnpm build`
+
+Builds the app for production into the `build` folder. The output is minified and the filenames include content hashes, so it is ready to deploy to any static host. To preview the build locally:
+
+```sh
+pnpm dlx serve -s build
+```
+
+See [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+
+### `pnpm eject`
 
 **Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Copies the Create React App build configuration (webpack, Babel, ESLint, etc.) into the project so you can change it directly. You don't need to do this for normal use.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Learn more
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started)
+- [React documentation](https://react.dev/)
+- [pnpm documentation](https://pnpm.io/motivation)
