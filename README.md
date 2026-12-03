@@ -2,6 +2,8 @@
 
 A simple browser teleprompter built with React and Bootstrap. Paste your script, set the font size, line height and scroll speed, and press play. The text can be mirrored for use with teleprompter glass.
 
+![Teleprompter screenshot](docs/screenshot.png)
+
 ## Requirements
 
 - [Node.js](https://nodejs.org/) 18 or newer
